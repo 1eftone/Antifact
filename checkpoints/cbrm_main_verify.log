@@ -1,0 +1,151 @@
+Epoch,BetaAcc,BetaGlobalRank,BytesGlobalRankAvg,BytesGlobalRankDetail
+Epoch 1:
+  Beta Acc: 0.20%
+  Beta Global Rank: 227
+  Bytes Global Rank Avg: 129.0000
+  Bytes Detail: [112, 71, 132, 54, 68, 74, 187, 50, 175, 242, 196, 62, 251, 20, 179, 191]
+--------------------------------------------------
+Epoch 2:
+  Beta Acc: 0.30%
+  Beta Global Rank: 230
+  Bytes Global Rank Avg: 119.8750
+  Bytes Detail: [56, 206, 98, 36, 26, 159, 86, 173, 255, 203, 38, 232, 40, 189, 104, 17]
+--------------------------------------------------
+Epoch 3:
+  Beta Acc: 0.30%
+  Beta Global Rank: 225
+  Bytes Global Rank Avg: 91.6875
+  Bytes Detail: [127, 42, 181, 30, 19, 131, 0, 48, 15, 24, 109, 211, 184, 66, 146, 134]
+--------------------------------------------------
+Epoch 4:
+  Beta Acc: 0.45%
+  Beta Global Rank: 94
+  Bytes Global Rank Avg: 102.5625
+  Bytes Detail: [46, 20, 159, 49, 74, 232, 84, 153, 113, 9, 132, 60, 248, 146, 81, 35]
+--------------------------------------------------
+Epoch 5:
+  Beta Acc: 0.30%
+  Beta Global Rank: 74
+  Bytes Global Rank Avg: 126.8125
+  Bytes Detail: [136, 77, 12, 242, 129, 123, 200, 103, 136, 81, 192, 155, 109, 180, 61, 93]
+--------------------------------------------------
+Epoch 6:
+  Beta Acc: 0.70%
+  Beta Global Rank: 118
+  Bytes Global Rank Avg: 109.2500
+  Bytes Detail: [144, 154, 113, 58, 26, 196, 91, 231, 63, 141, 41, 36, 125, 154, 34, 141]
+--------------------------------------------------
+Epoch 7:
+  Beta Acc: 0.40%
+  Beta Global Rank: 69
+  Bytes Global Rank Avg: 123.4375
+  Bytes Detail: [60, 179, 183, 114, 63, 186, 41, 247, 212, 142, 35, 119, 73, 41, 41, 239]
+--------------------------------------------------
+Epoch 8:
+  Beta Acc: 0.30%
+  Beta Global Rank: 182
+  Bytes Global Rank Avg: 130.6875
+  Bytes Detail: [20, 182, 200, 48, 14, 177, 125, 229, 235, 177, 106, 34, 149, 127, 63, 205]
+--------------------------------------------------
+Epoch 9:
+  Beta Acc: 0.50%
+  Beta Global Rank: 97
+  Bytes Global Rank Avg: 109.3125
+  Bytes Detail: [15, 220, 101, 13, 5, 200, 34, 24, 73, 214, 47, 131, 100, 191, 180, 201]
+--------------------------------------------------
+Epoch 10:
+  Beta Acc: 0.05%
+  Beta Global Rank: 245
+  Bytes Global Rank Avg: 127.8125
+  Bytes Detail: [81, 250, 189, 166, 43, 107, 83, 231, 132, 89, 148, 49, 217, 65, 8, 187]
+--------------------------------------------------
+Epoch 11:
+  Beta Acc: 0.75%
+  Beta Global Rank: 23
+  Bytes Global Rank Avg: 116.2500
+  Bytes Detail: [32, 114, 54, 19, 92, 226, 203, 119, 111, 121, 11, 76, 201, 144, 119, 218]
+--------------------------------------------------
+Epoch 12:
+  Beta Acc: 0.50%
+  Beta Global Rank: 85
+  Bytes Global Rank Avg: 0.1875
+  Bytes Detail: [0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 2]
+--------------------------------------------------
+Epoch 13:
+  Beta Acc: 0.25%
+  Beta Global Rank: 246
+  Bytes Global Rank Avg: 15.6250
+  Bytes Detail: [5, 11, 40, 2, 8, 2, 4, 32, 29, 25, 2, 53, 11, 10, 0, 16]
+--------------------------------------------------
+Epoch 14:
+  Beta Acc: 0.55%
+  Beta Global Rank: 22
+  Bytes Global Rank Avg: 61.9375
+  Bytes Detail: [41, 90, 42, 131, 24, 164, 46, 6, 161, 48, 2, 12, 33, 26, 60, 105]
+--------------------------------------------------
+Epoch 15:
+  Beta Acc: 0.35%
+  Beta Global Rank: 243
+  Bytes Global Rank Avg: 0.5000
+  Bytes Detail: [0, 1, 0, 0, 0, 0, 0, 4, 1, 0, 0, 0, 0, 0, 0, 2]
+--------------------------------------------------
+Epoch 16:
+  Beta Acc: 0.35%
+  Beta Global Rank: 247
+  Bytes Global Rank Avg: 15.4375
+  Bytes Detail: [2, 15, 66, 2, 36, 1, 4, 4, 52, 17, 0, 11, 18, 13, 1, 5]
+--------------------------------------------------
+Epoch 17:
+  Beta Acc: 0.45%
+  Beta Global Rank: 113
+  Bytes Global Rank Avg: 1.3125
+  Bytes Detail: [0, 1, 0, 0, 0, 4, 0, 0, 3, 0, 0, 0, 1, 0, 0, 12]
+--------------------------------------------------
+Epoch 18:
+  Beta Acc: 0.40%
+  Beta Global Rank: 173
+  Bytes Global Rank Avg: 0.0625
+  Bytes Detail: [0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+--------------------------------------------------
+Epoch 19:
+  Beta Acc: 0.50%
+  Beta Global Rank: 153
+  Bytes Global Rank Avg: 0.0000
+  Bytes Detail: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+--------------------------------------------------
+Epoch 20:
+  Beta Acc: 0.30%
+  Beta Global Rank: 47
+  Bytes Global Rank Avg: 0.0000
+  Bytes Detail: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+--------------------------------------------------
+Epoch 21:
+  Beta Acc: 0.55%
+  Beta Global Rank: 29
+  Bytes Global Rank Avg: 0.0000
+  Bytes Detail: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+--------------------------------------------------
+Epoch 22:
+  Beta Acc: 0.35%
+  Beta Global Rank: 235
+  Bytes Global Rank Avg: 0.0000
+  Bytes Detail: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+--------------------------------------------------
+Epoch 23:
+  Beta Acc: 0.40%
+  Beta Global Rank: 21
+  Bytes Global Rank Avg: 0.0000
+  Bytes Detail: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+--------------------------------------------------
+Epoch 24:
+  Beta Acc: 0.60%
+  Beta Global Rank: 57
+  Bytes Global Rank Avg: 0.0000
+  Bytes Detail: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+--------------------------------------------------
+Epoch 25:
+  Beta Acc: 0.55%
+  Beta Global Rank: 187
+  Bytes Global Rank Avg: 0.0000
+  Bytes Detail: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+--------------------------------------------------

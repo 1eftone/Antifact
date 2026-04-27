@@ -1,0 +1,4 @@
+panel,image_path
+Top: Physical SNR,results/figures/interpretability/components/snr_byte0_slot0.png
+Middle: Integrated Gradients,results/figures/interpretability/components/ig_map_byte0_slot0.png
+Bottom: Attention Map,results/figures/interpretability/components/attention_map_byte0_slot0.png
